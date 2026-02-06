@@ -1,0 +1,33 @@
+# Environment and config files
+.env
+.env.local
+config/database.php
+
+# Uploads and user generated content
+uploads/*
+!uploads/.gitkeep
+
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Zip files
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
